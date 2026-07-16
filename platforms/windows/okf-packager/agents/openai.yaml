@@ -1,0 +1,4 @@
+interface:
+  display_name: "OKF Packager"
+  short_description: "将卫星或航天任务长文档打包为经校验的 OKF v0.1 bundle"
+  default_prompt: "Use $okf-packager to package a satellite mission HTML document as a validated OKF v0.1 bundle."

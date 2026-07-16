@@ -1,0 +1,7 @@
+README.md text eol=lf
+SKILL.md -text
+agents/** -text
+tools/*.ps1 -text
+platforms/windows/okf-packager/SKILL.md -text
+platforms/windows/okf-packager/agents/** -text
+platforms/windows/okf-packager/tools/*.ps1 -text
